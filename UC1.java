@@ -4,7 +4,7 @@ public class UC1 {
     private char[][] board;
     private char currentPlayer;
 
-    public TicTacToe() {
+    public UC1 () {
         board = new char[3][3];
         currentPlayer = 'X';
         initializeBoard();
@@ -89,7 +89,7 @@ public class UC1 {
 
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
-        TicTacToe game = new TicTacToe();
+        UC1 game = new UC1 ();
         System.out.println("Tic-Tac-Toe Game Started!");
 
         while (true) {
